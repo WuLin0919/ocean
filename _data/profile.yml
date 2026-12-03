@@ -1,0 +1,33 @@
+primary_name: Haiyang Huang
+secondary_name: 黄海洋
+navbar_name: Haiyang Huang
+positions:
+  - name: Doctoral Student in Physics
+  - name: Tongji University
+email: 2311344@tongji.edu.cn
+short_bio_text_justify: true
+short_bio: >-
+  <p>Hi, my name is Haiyang Huang. Welcome to my homepage. I received my bachelor's
+  degree in Optoelectronic Information Science and Engineering from Tongji University in
+  2023. Currently, I am a Ph.D. student in Physics at the School of Physics Science and
+  Engineering, Tongji University, advised by <a
+  href="https://faculty.tongji.edu.cn/shiyuzhi/en/more/755706/jsjjgd/index.htm"
+  target="_blank">Professor Yuzhi Shi</a> and <a
+  href="https://faculty.tongji.edu.cn/chengxinbin/en/index.htm"
+  target="_blank">Professor Xinbin Cheng</a>. My research interest mainly focuses on
+  optical tweezers, optical forces and torques, chirality, particle manipulation,
+  optofluidics and so on. Welcome to reach out to me for communication and
+  cooperation.</p>
+portrait_url: /assets/images/photos/haiyang_huang.jpg
+portrait_caption: Haiyang Huang
+education:
+  - name: Tongji University
+    logo: /assets/images/badges/Tongji.png
+    dept: School of Physics Science and Engineering
+    position: Ph.D. student in Physics
+    date: Sep. 2023 - present
+  - name: Tongji University
+    logo: /assets/images/badges/Tongji.png
+    dept: School of Physics Science and Engineering
+    position: Bachelor's degree in Optoelectronic Information Science and Engineering
+    date: Sep. 2019 - Jun. 2023
