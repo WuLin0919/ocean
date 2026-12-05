@@ -85,7 +85,16 @@ verified:
       - Tao He
       - Sha Xiong
     source: https://www.mdpi.com/2072-666X/14/7/1326
-pending:
-  - 10.3788/CJL241370
-  - 10.3788/AOS231739
-pending_reason: Publisher pages unavailable; awaiting author confirmation. Existing author annotations retained.
+  10.3788/AOS231739:
+    corresponding:
+      - Yuzhi Shi
+      - Xinbin Cheng
+    source: 'User-provided publisher screenshot: codex-clipboard-96011f26-d30f-402b-831f-e5885d881e92.png'
+    note: Envelope icons identify both corresponding authors.
+  10.3788/CJL241370:
+    corresponding:
+      - Yuzhi Shi
+      - Xinbin Cheng
+    source: 'User-provided publisher screenshot: codex-clipboard-25026215-f17c-47ee-b3cc-e949d41eb9e3.png'
+    note: Envelope icons identify both corresponding authors.
+pending: []

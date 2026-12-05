@@ -12,8 +12,8 @@ authors:
   - Haiyang Huang
   - Tao He
   - Zhanshan Wang
-  - Yuzhi Shi
-  - Xinbin Cheng
+  - Yuzhi Shi#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.3788/CJL241370
 volume: "52"

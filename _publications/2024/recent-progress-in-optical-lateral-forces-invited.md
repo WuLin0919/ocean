@@ -5,7 +5,7 @@ selected: true
 pub: Acta Optica Sinica
 pub_date: "2024"
 authors:
-  - Yuzhi Shi
+  - Yuzhi Shi#
   - Chengxing Lai
   - Weicheng Yi
   - Haiyang Huang
@@ -14,7 +14,7 @@ authors:
   - Aiqun Liu
   - Chengwei Qiu
   - Zhanshan Wang
-  - Xinbin Cheng
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.3788/AOS231739
 volume: "44"
