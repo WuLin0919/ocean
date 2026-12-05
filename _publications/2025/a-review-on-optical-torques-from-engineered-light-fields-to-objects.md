@@ -7,17 +7,17 @@ pub_date: "2025"
 authors:
   - Tao He
   - Jingyao Zhang
-  - Din Ping Tsai
+  - Din Ping Tsai#
   - Junxiao Zhou
   - Haiyang Huang
   - Weicheng Yi
   - Zeyong Wei
-  - Yan Zu
+  - Yan Zu#
   - Qinghua Song
   - Zhanshan Wang
-  - Chengwei Qiu
-  - Yuzhi Shi
-  - Xinbin Cheng
+  - Chengwei Qiu#
+  - Yuzhi Shi#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.29026/oes.2025.250014
 volume: "4"

@@ -5,9 +5,9 @@ selected: true
 pub: "Light: Science & Applications"
 pub_date: "2026"
 authors:
-  - Weicheng Yi
-  - Yuzhi Shi
-  - Hongfei Jiao
+  - Weicheng Yi*
+  - Yuzhi Shi*#
+  - Hongfei Jiao#
   - Chengxing Lai
   - Haiyang Huang
   - Xinhua Dai
@@ -17,8 +17,8 @@ authors:
   - Zhanshan Wang
   - Zeyong Wei
   - C. T. Chan
-  - Chengwei Qiu
-  - Xinbin Cheng
+  - Chengwei Qiu#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.1038/s41377-026-02403-5
 volume: "15"

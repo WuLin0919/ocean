@@ -7,11 +7,11 @@ pub_date: "2024"
 authors:
   - Weicheng Yi*
   - Haiyang Huang*
-  - Chengxing Lai
-  - Tao He
+  - Chengxing Lai*
+  - Tao He*
   - Zhanshan Wang
-  - Xinhua Dai
-  - Yuzhi Shi
+  - Xinhua Dai#
+  - Yuzhi Shi#
   - Xinbin Cheng
 links:
   Paper: https://doi.org/10.3390/mi15101267

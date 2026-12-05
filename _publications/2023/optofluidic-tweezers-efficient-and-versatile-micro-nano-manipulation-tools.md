@@ -7,11 +7,11 @@ pub_date: "2023"
 authors:
   - Yuchen Zhu
   - Minmin You
-  - Yuzhi Shi
+  - Yuzhi Shi#
   - Haiyang Huang
   - Zeyong Wei
-  - Tao He
-  - Sha Xiong
+  - Tao He#
+  - Sha Xiong#
   - Zhanshan Wang
   - Xinbin Cheng
 links:

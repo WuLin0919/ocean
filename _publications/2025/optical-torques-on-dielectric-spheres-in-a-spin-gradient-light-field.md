@@ -7,7 +7,7 @@ pub_date: "2025"
 authors:
   - Haiyang Huang*
   - Pin Chieh Wu*
-  - Zeyong Wei
+  - Zeyong Wei#
   - Weicheng Yi
   - Chengxing Lai
   - Xiang Wu
@@ -19,9 +19,9 @@ authors:
   - Qigang Wang
   - Tao He
   - Zhanshan Wang
-  - C. T. Chan
-  - Yuzhi Shi
-  - Xinbin Cheng
+  - C. T. Chan#
+  - Yuzhi Shi#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.1002/lpor.202500386
 volume: "19"

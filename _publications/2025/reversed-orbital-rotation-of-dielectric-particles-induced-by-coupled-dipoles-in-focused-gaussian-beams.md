@@ -9,14 +9,14 @@ authors:
   - Zongqiang Tao
   - Ningjun Xiong
   - Wan Sun
-  - Chan Huang
+  - Chan Huang#
   - Xiaoyun Jiang
   - Haiyang Huang
   - Yuzhi Shi
   - Jun Chen
   - Zhili Wang
   - Qiwen Zhan
-  - Jigang Hu
+  - Jigang Hu#
 links:
   Paper: https://doi.org/10.1364/OE.566431
 volume: "33"

@@ -1,0 +1,91 @@
+checked_on: '2026-12-05'
+legend:
+  '*': Equal contribution
+  '#': Corresponding author (rendered as dagger)
+verified:
+  10.1016/j.matlit.2026.100047:
+    corresponding:
+      - Yuzhi Shi
+    equal:
+      - Haiyang Huang
+      - Weicheng Yi
+      - Hong Luo
+    source: https://www.sciencedirect.com/science/article/pii/S3117584826000475
+    note: Publisher marks Yuzhi Shi as lead contact (footnote 10); first three authors contributed equally (footnote 9).
+  10.1038/s41377-026-02403-5:
+    corresponding:
+      - Yuzhi Shi
+      - Hongfei Jiao
+      - Chengwei Qiu
+      - Xinbin Cheng
+    equal:
+      - Weicheng Yi
+      - Yuzhi Shi
+    source: https://www.nature.com/articles/s41377-026-02403-5.pdf
+  10.1002/lpor.71428:
+    corresponding:
+      - Siyu Dong
+      - Yuzhi Shi
+      - Weiming Zhu
+    source: https://onlinelibrary.wiley.com/doi/10.1002/lpor.71428
+  10.1021/acsnano.6c01194:
+    corresponding:
+      - Tao He
+      - Pin Chieh Wu
+      - Yuzhi Shi
+      - Xinbin Cheng
+    equal:
+      - Jingyao Zhang
+      - Chao Feng
+      - Tao He
+    source: https://physics.tongji.edu.cn/info/1078/4753.htm
+  10.1364/OE.566431:
+    corresponding:
+      - Chan Huang
+      - Jigang Hu
+    source: https://faculty.hfut.edu.cn/zhouleiming/en/index/298945/list/index.htm
+  10.1002/lpor.202500386:
+    corresponding:
+      - Zeyong Wei
+      - C. T. Chan
+      - Yuzhi Shi
+      - Xinbin Cheng
+    equal:
+      - Haiyang Huang
+      - Pin Chieh Wu
+    source: https://onlinelibrary.wiley.com/doi/10.1002/lpor.202500386
+  10.29026/oes.2025.250014:
+    corresponding:
+      - Din Ping Tsai
+      - Yan Zu
+      - Chengwei Qiu
+      - Yuzhi Shi
+      - Xinbin Cheng
+    source: https://www.oejournal.org/oes/article/doi/10.29026/oes.2025.250014
+    note: 'Verified using publisher article metadata: authors with corresper=true.'
+  10.1103/PhysRevLett.133.233802:
+    corresponding:
+      - Yuzhi Shi
+      - Chengwei Qiu
+      - Xinbin Cheng
+    source: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.233802
+  10.3390/mi15101267:
+    corresponding:
+      - Xinhua Dai
+      - Yuzhi Shi
+    equal:
+      - Weicheng Yi
+      - Haiyang Huang
+      - Chengxing Lai
+      - Tao He
+    source: https://www.mdpi.com/2072-666X/15/10/1267
+  10.3390/mi14071326:
+    corresponding:
+      - Yuzhi Shi
+      - Tao He
+      - Sha Xiong
+    source: https://www.mdpi.com/2072-666X/14/7/1326
+pending:
+  - 10.3788/CJL241370
+  - 10.3788/AOS231739
+pending_reason: Publisher pages unavailable; awaiting author confirmation. Existing author annotations retained.

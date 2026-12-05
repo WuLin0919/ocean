@@ -5,10 +5,10 @@ selected: true
 pub: ACS Nano
 pub_date: "2026"
 authors:
-  - Jingyao Zhang
-  - Chao Feng
-  - Tao He
-  - Pin Chieh Wu
+  - Jingyao Zhang*
+  - Chao Feng*
+  - Tao He*#
+  - Pin Chieh Wu#
   - Haiyang Huang
   - Yutsung Lin
   - Xiaodong Zhang
@@ -17,8 +17,8 @@ authors:
   - Zeyong Wei
   - Qinghua Song
   - Zhanshan Wang
-  - Yuzhi Shi
-  - Xinbin Cheng
+  - Yuzhi Shi#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.1021/acsnano.6c01194
 volume: "20"

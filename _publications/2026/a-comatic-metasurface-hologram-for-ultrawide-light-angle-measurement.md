@@ -6,15 +6,15 @@ pub: Laser & Photonics Reviews
 pub_date: "2026"
 authors:
   - Shibin Jiang
-  - Siyu Dong
+  - Siyu Dong#
   - Yijin Wang
   - Liming Huang
   - Zhirui Zeng
   - Kun Zheng
   - Fengchi Xu
   - Haiyang Huang
-  - Yuzhi Shi
-  - Weiming Zhu
+  - Yuzhi Shi#
+  - Weiming Zhu#
 links:
   Paper: https://doi.org/10.1002/lpor.71428
 volume: "20"

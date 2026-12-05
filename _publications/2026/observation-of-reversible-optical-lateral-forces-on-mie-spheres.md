@@ -5,16 +5,16 @@ selected: true
 pub: Matter & Light
 pub_date: "2026"
 authors:
-  - Haiyang Huang
-  - Weicheng Yi
-  - Hong Luo
+  - Haiyang Huang*
+  - Weicheng Yi*
+  - Hong Luo*
   - Xiaohao Xu
   - Ning Ru
   - Xiang Fang
   - Tao He
   - Qinghua Song
   - Zhanshan Wang
-  - Yuzhi Shi
+  - Yuzhi Shi#
   - Xinbin Cheng
 links:
   Paper: https://doi.org/10.1016/j.matlit.2026.100047

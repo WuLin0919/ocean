@@ -6,7 +6,7 @@ pub: Physical Review Letters
 pub_date: "2024"
 authors:
   - Chengxing Lai
-  - Yuzhi Shi
+  - Yuzhi Shi#
   - Haiyang Huang
   - Weicheng Yi
   - Alfredo Mazzulla
@@ -17,8 +17,8 @@ authors:
   - Qinghua Song
   - Pin Chieh Wu
   - Zhanshan Wang
-  - Chengwei Qiu
-  - Xinbin Cheng
+  - Chengwei Qiu#
+  - Xinbin Cheng#
 links:
   Paper: https://doi.org/10.1103/PhysRevLett.133.233802
 volume: "133"
